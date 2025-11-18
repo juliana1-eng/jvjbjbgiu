@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Devo ou Não Clicar? Guia Prático contra Phishing e Golpes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Devo ou Não Clicar?</h1>
+      <p class="tagline">Guia Prático contra Phishing e Golpes — entenda os riscos, proteja seus dados (LGPD) e teste seus reflexos com um quiz.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="introducao" class="card">
+      <h2>O que é LGPD e por que importa?</h2>
+      <p>
+        A LGPD (Lei Geral de Proteção de Dados) regula o uso de dados pessoais no Brasil. Ela existe para proteger sua privacidade,
+        garantir transparência sobre como empresas tratam seus dados e dar direitos a você, titular dos dados. Quando você cai
+        em golpes de phishing, seus dados pessoais podem ser coletados e usados para fraudes, clonagem de contas ou vendas
+        indevidas a terceiros — algo que a LGPD busca proteger, mas que depende também da sua atenção.
+      </p>
+    </section>
+
+    <section id="phishing" class="card">
+      <h2>O que é phishing?</h2>
+      <p>
+        <strong>Phishing</strong> é uma técnica usada por criminosos para enganar pessoas e obter informações sensíveis (senhas,
+        CPF, cartões, dados bancários). Geralmente acontece por e-mails, mensagens de texto, redes sociais ou sites falsos que imitam
+        empresas reais.
+      </p>
+
+      <h3>Exemplos comuns</h3>
+      <ul>
+        <li>Um e-mail “do banco” pedindo para atualizar dados através de um link.</li>
+        <li>Mensagem no WhatsApp com promessa de reembolso ou oferta e um link curto.</li>
+        <li>Site que pede login e senha igual ao site da sua conta, mas com endereço diferente.</li>
+      </ul>
+    </section>
+
+    <section id="riscos" class="card">
+      <h2>Quais riscos você corre?</h2>
+      <ul>
+        <li>Perda financeira (transferências não autorizadas).</li>
+        <li>Roubo de identidade (cadastros e compras em seu nome).</li>
+        <li>Exposição de informações sensíveis (documentos, fotos).</li>
+        <li>Vazamento de dados pessoais que pode afetar família e contatos.</li>
+      </ul>
+    </section>
+
+    <section id="como-evitar" class="card">
+      <h2>Como se proteger — boas práticas</h2>
+      <ol>
+        <li>Nunca clique em links suspeitos. Abra o site digitando o endereço oficial no navegador.</li>
+        <li>Cheque o remetente do e-mail (endereço completo) e erros de português ou urgência exagerada.</li>
+        <li>Ative a verificação em duas etapas (2FA) sempre que possível.</li>
+        <li>Não compartilhe códigos recebidos por SMS ou apps com ninguém.</li>
+        <li>Use senhas fortes e um gerenciador de senhas em vez de anotar tudo.</li>
+        <li>Atualize seu sistema e apps — muitos golpes exploram falhas não corrigidas.</li>
+        <li>Se uma empresa pedir dados por mensagem, entre em contato pelos canais oficiais antes de responder.</li>
+      </ol>
+      <p class="alert">Dica rápida: links falsos costumam ter domínios estranhos ou terminar em nomes diferentes do oficial. Passe o mouse (ou pressione e segure em dispositivos móveis) para ver o endereço real antes de clicar.</p>
+    </section>
+
+    <section id="lgpd-direitos" class="card">
+      <h2>Direitos que a LGPD te garante (resumido)</h2>
+      <ul>
+        <li>Saber quais dados uma empresa possui sobre você.</li>
+        <li>Solicitar correção ou exclusão de dados incorretos.</li>
+        <li>Recusar tratamento de dados quando não houver base legal.</li>
+        <li>Ser informado em caso de vazamento de dados.</li>
+      </ul>
+      <p>Se você suspeitar que seus dados foram comprometidos por um golpe, procure a empresa envolvida e, se necessário, registre uma denúncia aos órgãos competentes (polícia, PROCON) e ao encarregado de proteção de dados da organização.</p>
+    </section>
+
+    <section id="quiz" class="card quiz-card">
+      <h2>Quiz: Será que você cairia num golpe?</h2>
+      <p>Responda às situações abaixo e confira seu resultado no final.</p>
+
+      <form id="quizForm">
+        <ol>
+          <li>
+            <p><strong>Você recebe um e-mail do seu "banco" dizendo que sua conta foi bloqueada e tem um botão "Recuperar agora". O que você faz?</strong></p>
+            <label><input type="radio" name="q1" value="0" required> Clica no botão e insere seus dados para recuperar.</label><br>
+            <label><input type="radio" name="q1" value="1"> Ignora e liga para o telefone oficial do banco (não o do e-mail).</label>
+          </li>
+
+          <li>
+            <p><strong>Uma mensagem no WhatsApp promete reembolso de R$200 e pede que você clique em um link curto. Você:</strong></p>
+            <label><input type="radio" name="q2" value="0" required> Clica para receber o reembolso.</label><br>
+            <label><input type="radio" name="q2" value="1"> Desconfia, não clica e verifica o canal oficial.</label>
+          </li>
+
+          <li>
+            <p><strong>Um site pede seu CPF e senha para "verificar sua conta" antes de baixar um documento. Você:</strong></p>
+            <label><input type="radio" name="q3" value="0" required> Preenche — parece normal.</label><br>
+            <label><input type="radio" name="q3" value="1"> Fecha a página e busca o documento em fonte oficial.</label>
+          </li>
+
+          <li>
+            <p><strong>Você ganhou na loteria e precisa "confirmar identidade" enviando foto do RG por e-mail. Você:</strong></p>
+            <label><input type="radio" name="q4" value="0" required> Envia os documentos: quem não gostaria de ganhar?</label><br>
+            <label><input type="radio" name="q4" value="1"> Desconfia; ofertas inesperadas assim são golpe. Não envia.</label>
+          </li>
+
+          <li>
+            <p><strong>Recebe um link encurtado em rede social sobre "cupom grátis". Antes de clicar, você:</strong></p>
+            <label><input type="radio" name="q5" value="0" required> Clica rapidamente para aproveitar.</label><br>
+            <label><input type="radio" name="q5" value="1"> Usa um serviço para expandir o link ou evita clicar e verifica fonte.</label>
+          </li>
+        </ol>
+
+        <button type="button" id="submitQuiz" class="btn">Enviar respostas</button>
+      </form>
+
+      <div id="quizResult" class="result hidden" aria-live="polite"></div>
+    </section>
+
+    <footer class="footer card">
+      <p>Este conteúdo é educativo. Em caso de suspeita de crime, procure a autoridade policial e os canais oficiais das empresas envolvidas.</p>
+      <p class="small">Criado com foco em <strong>LGPD</strong> e boas práticas de segurança digital.</p>
+    </footer>
+  </main>
+
+  <script>
+    // Quiz logic
+    document.getElementById('submitQuiz').addEventListener('click', function () {
+      const form = document.getElementById('quizForm');
+      const formData = new FormData(form);
+      let score = 0;
+      for (let i = 1; i <= 5; i++) {
+        const answer = formData.get('q' + i);
+        if (answer === null) {
+          alert('Por favor, responda todas as perguntas antes de enviar.');
+          return;
+        }
+        score += Number(answer);
+      }
+
+      const resultDiv = document.getElementById('quizResult');
+      resultDiv.classList.remove('hidden');
+
+      let message = '';
+      if (score >= 4) {
+        message = '<h3>Ótimo — você parece bem atento(a)!</h3>' +
+                  '<p>Você respondeu corretamente à maioria das situações. Continue praticando boas rotinas: 2FA, verificar remetentes e nunca compartilhar códigos.</p>';
+      } else if (score >= 2) {
+        message = '<h3>Cuidado — tem pontos de atenção.</h3>' +
+                  '<p>Você acertou algumas respostas, mas ainda há comportamentos de risco. Reveja as dicas e evite clicar em links desconhecidos.</p>';
+      } else {
+        message = '<h3>Alerta — é provável que você caia em golpes.</h3>' +
+                  '<p>Reforce seus hábitos de segurança: não clique em links desconhecidos, verifique remetentes, use 2FA, e nunca compartilhe senhas ou códigos.</p>';
+      }
+
+      message += '<p class="score">Sua pontuação: ' + score + ' / 5</p>';
+      resultDiv.innerHTML = message;
+      resultDiv.scrollIntoView({behavior: 'smooth', block: 'center'});
+    });
+  </script>
+</body>
+</html>
+
+</html>
